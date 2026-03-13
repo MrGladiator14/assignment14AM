@@ -1,0 +1,27 @@
+bryson@bryson-Nitro-15:~/dev/week-3/assignment14AM$ mysql -u root -p1234 < /home/bryson/dev/week-3/assignment14AM/partD/sql_interview_questions.sql
+mysql: [Warning] Using a password on the command line interface can be insecure.
+employee_name   position        department_name
+Lisa Anderson   Business Analyst        Project Management
+Jennifer Taylor QA Engineer     Engineering
+David Martinez  Software Developer      IT Operations
+employee_name   position        salary  department_name
+Sarah Johnson   Lead Developer  85000.00        Engineering
+Emily Davis     DevOps Engineer 80000.00        Engineering
+David Martinez  Software Developer      75000.00        IT Operations
+Mike Chen       Database Administrator  70000.00        IT Operations
+John Smith      Project Manager 75000.00        Project Management
+Lisa Anderson   Business Analyst        68000.00        Project Management
+Robert Wilson   Security Analyst        65000.00        Security
+department_name avg_project_budget      project_count
+Engineering     97500.000000    2
+project1        project2        overlap_days
+Mobile App Development  Cloud Infrastructure    228
+Website Redesign        Cloud Infrastructure    168
+Website Redesign        Mobile App Development  151
+Website Redesign        Database Migration      72
+Mobile App Development  Database Migration      72
+Database Migration      Cloud Infrastructure    72
+Website Redesign        Security Audit  30
+Mobile App Development  Security Audit  30
+Database Migration      Security Audit  30
+Cloud Infrastructure    Security Audit  30
